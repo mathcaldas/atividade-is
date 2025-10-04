@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora - Pegada de Carbono Digital</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Calculadora de Pegada Digital</h1>
+            <a href="index.html" class="btn-back">Voltar</a>
+        </header>
+
+        <form id="carbonForm" class="carbon-form">
+            <h2>Informe seus dados de uso digital:</h2>
+            
+            <div class="form-group">
+                <label for="internet">Horas de navegação na internet por dia:</label>
+                <input type="number" id="internet" name="internet" min="0" max="24" step="0.5" required>
+            </div>
+
+            <div class="form-group">
+                <label for="streaming">Horas de streaming por dia:</label>
+                <input type="number" id="streaming" name="streaming" min="0" max="24" step="0.5" required>
+            </div>
+
+            <div class="form-group">
+                <label for="emails">Número de emails enviados por dia:</label>
+                <input type="number" id="emails" name="emails" min="0" required>
+            </div>
+
+            <div class="form-group">
+                <label for="social">Horas de uso de redes sociais por dia:</label>
+                <input type="number" id="social" name="social" min="0" max="24" step="0.5" required>
+            </div>
+
+            <div class="form-group">
+                <label for="cloud">Armazenamento em nuvem (GB):</label>
+                <input type="number" id="cloud" name="cloud" min="0" step="1" required>
+            </div>
+
+            <button type="submit" class="btn-primary">Calcular Pegada de Carbono</button>
+        </form>
+
+        <div id="results" class="results-section" style="display: none;">
+            <h2>Resultados</h2>
+            <div class="result-card">
+                <h3>Sua Pegada de Carbono Digital:</h3>
+                <p id="userFootprint" class="footprint-value"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="calculator.js"></script>
+</body>
+</html>
